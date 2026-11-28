@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar Managed IT | Public Site</title>
+  <meta name="description" content="Northstar Managed IT provides managed IT, secure networking and cloud services.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="public">
+
+  <div class="envbar">
+    <div class="wrap">
+      <span>PUBLIC SITE &middot; hosted on Vercel</span>
+      <span>Auto-deployed from GitHub <code>main</code></span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <div class="brand">Northstar<span>.</span></div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#deployment">Deployment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <h1>Reliable IT, built to be secure.</h1>
+      <p>Northstar Managed IT designs and runs the infrastructure behind growing teams:
+         directory services, private networking, file services and web delivery.</p>
+      <a class="btn" href="#services">Explore services</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What we do</h2>
+        <p class="lead">Four service lines, one operations team.</p>
+        <div class="grid">
+          <div class="card"><span class="tag">Identity</span><h3>Directory &amp; Access</h3>
+            <p>Active Directory, DNS and Group Policy for consistent, auditable access.</p></div>
+          <div class="card"><span class="tag">Network</span><h3>Private Networking</h3>
+            <p>Zero-trust remote access with Tailscale so internal tools never face the open internet.</p></div>
+          <div class="card"><span class="tag">Data</span><h3>File Services</h3>
+            <p>Structured shares and permissions that match how your teams actually work.</p></div>
+          <div class="card"><span class="tag">Web</span><h3>Web Delivery</h3>
+            <p>Public sites on modern CI/CD and internal sites on hardened servers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About</h2>
+        <p class="lead">A small team with enterprise habits: least privilege, documented changes, tested rollouts.</p>
+      </div>
+    </section>
+
+    <section id="deployment">
+      <div class="wrap">
+        <h2>How this site is deployed</h2>
+        <p class="lead">Every push to <code>main</code> triggers a new Vercel production deployment.</p>
+        <table>
+          <tr><th>Source</th><td>GitHub repository, branch <code>main</code></td></tr>
+          <tr><th>Host</th><td>Vercel (public internet)</td></tr>
+          <tr><th>Pipeline</th><td>GitHub &rarr; Vercel Git integration &rarr; production</td></tr>
+          <tr><th>CI/CD test marker</th><td><code id="deploy-marker">deploy-test-001</code></td></tr>
+        </table>
+        <p class="lead" style="margin-top:14px">
+          To prove automatic deployment, change the marker value in <code>public/index.html</code>,
+          push to <code>main</code>, and watch this value change on the live site.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div class="card">
+          <p>Email: <a href="mailto:akshitcapstone.com">akshitcapstone.com</a><br>
+             Public information only. Internal resources are available to staff over the private network.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Northstar Managed IT</span>
+      <span>Public environment</span>
+    </div>
+  </footer>
+
+</body>
+</html>
