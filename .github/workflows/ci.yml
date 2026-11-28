@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  site-checks:
+    name: Site checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run site checks
+        run: bash scripts/check-site.sh
+
+      - name: Show deployed marker
+        run: grep -o 'deploy-test-[0-9]*' public/index.html | head -n1
+
+# Deployment itself is handled by Vercel's GitHub integration:
+#   push to main -> Vercel builds public/ -> new production deployment.
+# This workflow is the visible CI check that runs on the same push.
