@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Northstar Managed IT | Internal Site</title>
+  <meta name="description" content="Northstar Managed IT internal site, available over Tailscale only.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="internal">
+
+  <div class="envbar">
+    <div class="wrap">
+      <span>INTERNAL SITE &middot; reachable only over Tailscale</span>
+      <span>Ubuntu LTS &middot; Nginx</span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <div class="brand">Northstar<span>.</span></div>
+      <nav>
+        <a href="#status">Status</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <h1>Reliable IT, built to be secure.</h1>
+      <p>Northstar Managed IT designs and runs the infrastructure behind growing teams:
+         directory services, private networking, file services and web delivery.</p>
+      <a class="btn" href="#status">View system status</a>
+      <a class="btn ghost" href="#services">Explore services</a>
+    </div>
+
+    <!-- INTENTIONAL DIFFERENCE: internal-only status page -->
+    <section id="status">
+      <div class="wrap">
+        <h2>Internal status</h2>
+        <p class="lead">Shown only on the internal site. The public site has a landing page and deployment details instead.</p>
+        <div class="notice"><strong>Connected over the private network.</strong>
+          If you can read this page, DNS resolved the internal name and Tailscale routed you to the server.</div>
+        <table>
+          <tr><th>Name you used</th><td><code id="host">...</code></td></tr>
+          <tr><th>Protocol</th><td><code id="proto">...</code></td></tr>
+          <tr><th>Page loaded at</th><td><code id="time">...</code></td></tr>
+          <tr><th>Server</th><td><code>ubuntu-web</code> &middot; internal web server</td></tr>
+          <tr><th>Access</th><td>Tailscale range <code>100.64.0.0/10</code> only</td></tr>
+          <tr><th>Web server</th><td>Nginx, default page removed, version hidden</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What we do</h2>
+        <p class="lead">Four service lines, one operations team.</p>
+        <div class="grid">
+          <div class="card"><span class="tag">Identity</span><h3>Directory &amp; Access</h3>
+            <p>Active Directory, DNS and Group Policy for consistent, auditable access.</p></div>
+          <div class="card"><span class="tag">Network</span><h3>Private Networking</h3>
+            <p>Zero-trust remote access with Tailscale so internal tools never face the open internet.</p></div>
+          <div class="card"><span class="tag">Data</span><h3>File Services</h3>
+            <p>Structured shares and permissions that match how your teams actually work.</p></div>
+          <div class="card"><span class="tag">Web</span><h3>Web Delivery</h3>
+            <p>Public sites on modern CI/CD and internal sites on hardened servers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About</h2>
+        <p class="lead">A small team with enterprise habits: least privilege, documented changes, tested rollouts.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div class="card">
+          <p>Email: <a href="mailto:akshitcapstone.com">akshitcapstone.com</a><br>
+             Internal staff: contact IT through the usual internal channels.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Northstar Managed IT</span>
+      <span>Internal environment</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('host').textContent = location.hostname;
+    document.getElementById('proto').textContent = location.protocol.replace(':','').toUpperCase();
+    document.getElementById('time').textContent = new Date().toLocaleString();
+  </script>
+</body>
+</html>
